@@ -15,7 +15,7 @@ function Home() {
 
     const load = useCallback(() => {
         setStatus('loading');
-        axios.get('http://localhost:5000/products')
+        axios.get('https://perfume-shope.onrender.com/products')
             .then(res => { setProducts(res.data); setStatus('ready'); })
             .catch(() => setStatus('error'));
     }, []);

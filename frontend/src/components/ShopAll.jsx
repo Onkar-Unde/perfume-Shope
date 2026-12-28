@@ -10,7 +10,7 @@ function ShopAll() {
     const navigate = useNavigate();  
 
     useEffect(() => {
-        axios.get("http://localhost:5000/products/")
+        axios.get("https://perfume-shope.onrender.com/products/")
             .then(response => {
                 console.log("API Response:", response.data); 
                 if (Array.isArray(response.data)) {

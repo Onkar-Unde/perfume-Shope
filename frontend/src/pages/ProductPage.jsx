@@ -6,7 +6,7 @@ import ReviewForm from '../components/ReviewForm';
 import ImageGallery from '../components/ImageGallery';
 import './ProductPage.css';
 
-const API = 'http://localhost:5000';
+const API = 'https://perfume-shope.onrender.com';
 
 function Stars({ value }) {
     return (

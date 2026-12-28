@@ -19,7 +19,7 @@ function ReviewForm({ productId, onAdded }) {
         setSending(true);
         setStatus({ text: "", error: false });
         try {
-            const res = await axios.post("http://localhost:5000/reviews", { ...review, productId });
+            const res = await axios.post("https://perfume-shope.onrender.com/reviews", { ...review, productId });
             onAdded?.({ ...review, ...res.data?.review });
             setReview(EMPTY);
             setStatus({ text: "Thank you! Your review was submitted.", error: false });
