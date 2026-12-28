@@ -1,0 +1,32 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&display=swap");
+
+body { margin: 0; background: #faf8f4; color: #1c1b19; font-family: system-ui, sans-serif; }
+.home { width: 100%; }
+.home h1, .home h2 { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 500; }
+.home .hero, .home-section, .home-closing { box-sizing: border-box; max-width: 1200px; margin-left: auto; margin-right: auto; }
+
+/* Calmer, classic colours for the banner */
+.home .hero-intro { background: #1c1b19; border-radius: 6px; }
+.home .hero-tile { border-radius: 6px; }
+.home .hero-btn { background: #c9a86a; color: #1c1b19; border-radius: 2px; }
+.home .hero-tile span { border-radius: 2px; color: #1c1b19; }
+
+.home-section { padding: 72px 20px; }
+.home-head { text-align: center; }
+.home-head p { margin: 0; color: #8a6d35; font-style: italic; }
+.home-head h2 { margin: 4px 0 32px; font-size: clamp(2.2rem, 5vw, 3.5rem); }
+.home-tools { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding: 0 0 20px; border-bottom: 1px solid #e4ded2; }
+.home-tools input, .home-tools select { padding: 12px 14px; border: 1px solid #d8d1c2; border-radius: 2px; background: #fff; font: inherit; color: #000; }
+.home-tools input { flex: 1; max-width: 360px; min-width: 200px; }
+.home .product-grid { grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); padding: 32px 0; margin: 0; max-width: none; }
+.home .product-card { border-radius: 4px; }
+.home .add-to-cart { border-radius: 2px; }
+.home-state { padding-top: 24px; text-align: center; }
+.skeleton { aspect-ratio: 3 / 4; border-radius: 4px; background: #ece7dc; animation: pulse 1.2s ease-in-out infinite alternate; }
+@keyframes pulse { to { opacity: 0.45; } }
+.home-more, .home-state button { display: block; margin: 0 auto; padding: 14px 36px; border: 1px solid #1c1b19; background: transparent; font: inherit; cursor: pointer; }
+.home-more:hover, .home-state button:hover { background: #1c1b19; color: #fff; }
+.home-closing { padding: 72px 20px; text-align: center; border-top: 1px solid #e4ded2; }
+.home-closing h2 { margin: 0 0 24px; font-size: clamp(2rem, 5vw, 3.2rem); }
+.home-closing a { display: inline-block; padding: 14px 32px; background: #1c1b19; color: #fff; text-decoration: none; }
+@media (prefers-reduced-motion: reduce) { .skeleton { animation: none; } }
